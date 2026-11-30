@@ -1,0 +1,6 @@
+KARTHIK RAO
+karthik.rao@example.com | DevOps & Embedded Systems Engineer
+
+Summary: 3 years of experience in Linux systems, automation, electronics validation, and networking.
+Skills: Python, C, C++, Linux, Unix, Docker, Automation, Testing, Electronics, Troubleshooting, Debugging, TCP/IP, Routing, Switching, Git
+Education: B.E. in Electronics Engineering

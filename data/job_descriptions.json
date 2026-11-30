@@ -1,0 +1,23 @@
+{
+  "Test & Automation Engineer": {
+    "title": "Test & Automation Engineer",
+    "description": "Role: Test & Automation Engineer\nWe are looking for a Test Engineer with 2+ years of experience in electronics testing, troubleshooting, and system validation.\n\nRequired Skills:\n- Python scripting for automation and pytest\n- SQL and database knowledge (MySQL or PostgreSQL)\n- Electronics testing, circuit design, debugging, and system validation\n- Linux command line and Git\n\nPreferred Skills:\n- Docker, CI/CD, and Jenkins\n- TCP/IP networking and Wireshark"
+  },
+  "Machine Learning Engineer": {
+    "title": "Machine Learning Engineer",
+    "description": "Role: Machine Learning Engineer\nSeeking an ML Engineer with 2+ years of experience building and deploying production NLP and predictive models.\n\nRequired Skills:\n- Python, Scikit-learn, PyTorch or TensorFlow\n- Natural Language Processing (NLP), Transformers, BERT, spaCy, NLTK\n- Pandas, NumPy, SQL, Feature Engineering, Model Evaluation\n- FastAPI, Docker, Git\n\nPreferred Skills:\n- AWS or GCP, Kubernetes, CI/CD\n- LangChain, RAG, LLM fine-tuning"
+  },
+  "Data Scientist": {
+    "title": "Data Scientist",
+    "description": "Role: Data Scientist\nWe are hiring a Data Scientist with 2+ years of experience turning complex datasets into actionable business decisions.\n\nRequired Skills:\n- Python, SQL, Pandas, NumPy, Scikit-learn\n- Statistics, Exploratory Data Analysis, A/B Testing, Predictive Modeling\n- Data Visualization with Matplotlib, Seaborn, Power BI or Tableau\n\nPreferred Skills:\n- XGBoost, LightGBM, Spark\n- AWS or BigQuery"
+  },
+  "Backend Software Engineer": {
+    "title": "Backend Software Engineer",
+    "description": "Role: Backend Software Engineer\nLooking for a Backend Engineer with 3+ years of experience designing scalable APIs and microservices.\n\nRequired Skills:\n- Python or Java, FastAPI or Django\n- PostgreSQL, Redis, REST API, Microservices\n- Docker, Linux, Git, Unit Testing, CI/CD\n\nPreferred Skills:\n- Kubernetes, AWS, Kafka, GraphQL"
+  },
+  "Data Analyst": {
+    "title": "Data Analyst",
+    "description": "Role: Data Analyst\nHiring a Data Analyst with 1+ years of experience creating executive dashboards and automated reporting pipelines.\n\nRequired Skills:\n- SQL, Excel, Power BI or Tableau\n- Python, Pandas, Data Analysis, Data Visualization, Statistics\n\nPreferred Skills:\n- ETL, MySQL, PostgreSQL, A/B Testing"
+  }
+}
+

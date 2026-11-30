@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#0284c7"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#eef2f7"
+textColor = "#0f172a"
+borderColor = "#cbd5e1"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+
+[server]
+headless = true
+

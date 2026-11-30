@@ -1,0 +1,142 @@
+{
+  "classifier_metrics": {
+    "total_samples": 96,
+    "num_categories": 8,
+    "categories": [
+      "Cybersecurity",
+      "Data Analytics",
+      "Data Science",
+      "DevOps & Cloud",
+      "HR & Operations",
+      "Machine Learning",
+      "Software Engineering",
+      "Test & QA Engineering"
+    ],
+    "test_accuracy": 1.0,
+    "test_precision_macro": 1.0,
+    "test_recall_macro": 1.0,
+    "test_f1_macro": 1.0,
+    "cv_f1_macro_mean": 1.0,
+    "cv_f1_macro_std": 0.0,
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "model_path": "C:\\Users\\thanu\\OneDrive\\Desktop\\AI Resume screening System\\models\\resume_classifier.joblib"
+  },
+  "ranking_benchmark": {
+    "Test & Automation Engineer": {
+      "expected_category": "Test & QA Engineering",
+      "precision_at_5": 1.0,
+      "top_1_candidate": "ID-1029 (Test & QA Engineering)",
+      "top_1_score": 74.54,
+      "engine_used": "TF-IDF + LSA (Scikit-learn)"
+    },
+    "Machine Learning Engineer": {
+      "expected_category": "Machine Learning",
+      "precision_at_5": 1.0,
+      "top_1_candidate": "ID-1012 (Machine Learning)",
+      "top_1_score": 65.05,
+      "engine_used": "TF-IDF + LSA (Scikit-learn)"
+    },
+    "Data Scientist": {
+      "expected_category": "Data Science",
+      "precision_at_5": 1.0,
+      "top_1_candidate": "ID-1017 (Data Science)",
+      "top_1_score": 76.76,
+      "engine_used": "TF-IDF + LSA (Scikit-learn)"
+    },
+    "Backend Software Engineer": {
+      "expected_category": "Software Engineering",
+      "precision_at_5": 1.0,
+      "top_1_candidate": "ID-1041 (Software Engineering)",
+      "top_1_score": 71.56,
+      "engine_used": "TF-IDF + LSA (Scikit-learn)"
+    },
+    "Data Analyst": {
+      "expected_category": "Data Analytics",
+      "precision_at_5": 1.0,
+      "top_1_candidate": "ID-1054 (Data Analytics)",
+      "top_1_score": 76.53,
+      "engine_used": "TF-IDF + LSA (Scikit-learn)"
+    }
+  }
+}

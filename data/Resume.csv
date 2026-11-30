@@ -1,0 +1,673 @@
+ID,Category,Resume_str
+1001,Machine Learning,"Candidate ID 1001 | Machine Learning Engineer
+Summary: Results-driven Machine Learning Engineer with 1.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: tensorflow, machine learning, bert, nlp, langchain, model evaluation, numpy, sql.
+Experience:
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Collaborated in agile teams with strong problem solving and communication."
+1002,Machine Learning,"Candidate ID 1002 | Applied AI Engineer
+Summary: Results-driven Applied AI Engineer with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: pytorch, tensorflow, bert, python, machine learning, nltk, feature engineering, hugging face, docker, pandas, sql, numpy.
+Experience:
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Collaborated in agile teams with strong problem solving and communication."
+1003,Machine Learning,"Candidate ID 1003 | NLP Engineer
+Summary: Results-driven NLP Engineer with 4+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: scikit-learn, machine learning, transformers, python, tensorflow, bert, fastapi, rag, hugging face, docker.
+Experience:
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Collaborated in agile teams with strong problem solving and communication."
+1004,Machine Learning,"Candidate ID 1004 | ML Research Associate
+Summary: Results-driven ML Research Associate with 7+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: bert, python, tensorflow, scikit-learn, hugging face, nltk, numpy, pandas, langchain, sql.
+Experience:
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Collaborated in agile teams with strong problem solving and communication."
+1005,Machine Learning,"Candidate ID 1005 | Machine Learning Engineer
+Summary: Results-driven Machine Learning Engineer with 2.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: bert, scikit-learn, pytorch, transformers, fastapi, rag, nltk, docker, numpy.
+Experience:
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Collaborated in agile teams with strong problem solving and communication."
+1006,Machine Learning,"Candidate ID 1006 | Applied AI Engineer
+Summary: Results-driven Applied AI Engineer with 7+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: scikit-learn, pytorch, bert, transformers, machine learning, pandas, nltk, rag, fastapi, sql, spacy.
+Experience:
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Collaborated in agile teams with strong problem solving and communication."
+1007,Machine Learning,"Candidate ID 1007 | NLP Engineer
+Summary: Results-driven NLP Engineer with 4+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: transformers, pytorch, nlp, bert, machine learning, spacy, nltk, model evaluation, hugging face, docker, fastapi.
+Experience:
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Collaborated in agile teams with strong problem solving and communication."
+1008,Machine Learning,"Candidate ID 1008 | ML Research Associate
+Summary: Results-driven ML Research Associate with 5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: pytorch, machine learning, tensorflow, transformers, python, nlp, spacy, langchain, rag, sql.
+Experience:
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Collaborated in agile teams with strong problem solving and communication."
+1009,Machine Learning,"Candidate ID 1009 | Machine Learning Engineer
+Summary: Results-driven Machine Learning Engineer with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: transformers, tensorflow, scikit-learn, bert, python, nlp, pytorch, langchain, fastapi, numpy, docker, sql, hugging face.
+Experience:
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Collaborated in agile teams with strong problem solving and communication."
+1010,Machine Learning,"Candidate ID 1010 | Applied AI Engineer
+Summary: Results-driven Applied AI Engineer with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: scikit-learn, tensorflow, python, transformers, machine learning, nlp, pytorch, bert, hugging face, fastapi, feature engineering, pandas.
+Experience:
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Collaborated in agile teams with strong problem solving and communication."
+1011,Machine Learning,"Candidate ID 1011 | NLP Engineer
+Summary: Results-driven NLP Engineer with 3+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: python, machine learning, tensorflow, transformers, nlp, numpy, model evaluation, spacy, hugging face, feature engineering, docker, rag.
+Experience:
+- Trained gradient-boosted and neural classifiers with cross-validation, improving macro F1-score by 14%.
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Collaborated in agile teams with strong problem solving and communication."
+1012,Machine Learning,"Candidate ID 1012 | ML Research Associate
+Summary: Results-driven ML Research Associate with 2.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: pytorch, nlp, scikit-learn, transformers, bert, machine learning, tensorflow, python, nltk, numpy, fastapi, pandas, rag.
+Experience:
+- Deployed containerized inference microservices on AWS using Docker and automated CI/CD checks.
+- Built an end-to-end semantic search and document ranking pipeline using BERT embeddings and FastAPI.
+- Collaborated in agile teams with strong problem solving and communication."
+1013,Data Science,"Candidate ID 1013 | Data Scientist
+Summary: Results-driven Data Scientist with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: statistics, predictive modeling, python, sql, a/b testing, seaborn, bigquery, matplotlib.
+Experience:
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Collaborated in agile teams with strong problem solving and communication."
+1014,Data Science,"Candidate ID 1014 | Quantitative Analyst
+Summary: Results-driven Quantitative Analyst with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: scikit-learn, sql, predictive modeling, numpy, python, power bi, lightgbm, a/b testing, bigquery, tableau, xgboost, exploratory data analysis.
+Experience:
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Collaborated in agile teams with strong problem solving and communication."
+1015,Data Science,"Candidate ID 1015 | Decision Scientist
+Summary: Results-driven Decision Scientist with 1+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: python, numpy, pandas, predictive modeling, lightgbm, bigquery, matplotlib, tableau, exploratory data analysis.
+Experience:
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Collaborated in agile teams with strong problem solving and communication."
+1016,Data Science,"Candidate ID 1016 | Product Data Scientist
+Summary: Results-driven Product Data Scientist with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: sql, python, numpy, statistics, scikit-learn, pandas, predictive modeling, xgboost, power bi, lightgbm, tableau, exploratory data analysis.
+Experience:
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Collaborated in agile teams with strong problem solving and communication."
+1017,Data Science,"Candidate ID 1017 | Data Scientist
+Summary: Results-driven Data Scientist with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: python, numpy, pandas, statistics, sql, scikit-learn, predictive modeling, lightgbm, matplotlib, exploratory data analysis, a/b testing, tableau.
+Experience:
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Collaborated in agile teams with strong problem solving and communication."
+1018,Data Science,"Candidate ID 1018 | Quantitative Analyst
+Summary: Results-driven Quantitative Analyst with 4+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: python, scikit-learn, numpy, sql, bigquery, exploratory data analysis, power bi, tableau.
+Experience:
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Collaborated in agile teams with strong problem solving and communication."
+1019,Data Science,"Candidate ID 1019 | Decision Scientist
+Summary: Results-driven Decision Scientist with 2.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: python, scikit-learn, sql, predictive modeling, pandas, numpy, statistics, matplotlib, lightgbm, seaborn, power bi, xgboost, exploratory data analysis.
+Experience:
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Collaborated in agile teams with strong problem solving and communication."
+1020,Data Science,"Candidate ID 1020 | Product Data Scientist
+Summary: Results-driven Product Data Scientist with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: numpy, pandas, python, scikit-learn, sql, predictive modeling, bigquery, lightgbm, matplotlib, xgboost.
+Experience:
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Collaborated in agile teams with strong problem solving and communication."
+1021,Data Science,"Candidate ID 1021 | Data Scientist
+Summary: Results-driven Data Scientist with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: pandas, predictive modeling, sql, numpy, statistics, bigquery, a/b testing, seaborn, matplotlib, xgboost, tableau.
+Experience:
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Collaborated in agile teams with strong problem solving and communication."
+1022,Data Science,"Candidate ID 1022 | Quantitative Analyst
+Summary: Results-driven Quantitative Analyst with 1.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: statistics, scikit-learn, sql, pandas, lightgbm, seaborn, exploratory data analysis, tableau, xgboost, bigquery.
+Experience:
+- Performed exploratory data analysis and statistical hypothesis testing across 4M+ transactional records.
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Collaborated in agile teams with strong problem solving and communication."
+1023,Data Science,"Candidate ID 1023 | Decision Scientist
+Summary: Results-driven Decision Scientist with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: predictive modeling, pandas, python, scikit-learn, sql, numpy, statistics, tableau, power bi, matplotlib, a/b testing, seaborn.
+Experience:
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Collaborated in agile teams with strong problem solving and communication."
+1024,Data Science,"Candidate ID 1024 | Product Data Scientist
+Summary: Results-driven Product Data Scientist with 7+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: predictive modeling, pandas, scikit-learn, sql, xgboost, a/b testing, bigquery, power bi, tableau, seaborn, matplotlib.
+Experience:
+- Built forecasting pipelines and interactive executive scorecards in Power BI and Python.
+- Designed customer churn propensity models and A/B experiments driving a 9% retention lift.
+- Collaborated in agile teams with strong problem solving and communication."
+1025,Test & QA Engineering,"Candidate ID 1025 | Test & Automation Engineer
+Summary: Results-driven Test & Automation Engineer with 1.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: troubleshooting, debugging, automation, testing, python, mysql, pytest, playwright, sql, wireshark.
+Experience:
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Collaborated in agile teams with strong problem solving and communication."
+1026,Test & QA Engineering,"Candidate ID 1026 | QA Automation Engineer
+Summary: Results-driven QA Automation Engineer with 3+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: system validation, testing, debugging, troubleshooting, electronics, wireshark, linux, sql, circuit design, tcp/ip, selenium.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Collaborated in agile teams with strong problem solving and communication."
+1027,Test & QA Engineering,"Candidate ID 1027 | Hardware Validation Engineer
+Summary: Results-driven Hardware Validation Engineer with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: python, testing, system validation, automation, debugging, pytest, selenium, circuit design, playwright, ci/cd, wireshark.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1028,Test & QA Engineering,"Candidate ID 1028 | SDET
+Summary: Results-driven SDET with 4+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: python, debugging, testing, automation, troubleshooting, system validation, tcp/ip, mysql, pytest, git.
+Experience:
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Collaborated in agile teams with strong problem solving and communication."
+1029,Test & QA Engineering,"Candidate ID 1029 | Test & Automation Engineer
+Summary: Results-driven Test & Automation Engineer with 4+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: testing, python, troubleshooting, debugging, system validation, git, circuit design, ci/cd, mysql, sql, jenkins.
+Experience:
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1030,Test & QA Engineering,"Candidate ID 1030 | QA Automation Engineer
+Summary: Results-driven QA Automation Engineer with 7+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: automation, debugging, troubleshooting, python, jenkins, wireshark, circuit design, mysql, git.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1031,Test & QA Engineering,"Candidate ID 1031 | Hardware Validation Engineer
+Summary: Results-driven Hardware Validation Engineer with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: debugging, troubleshooting, python, automation, linux, ci/cd, electronics, git, wireshark, playwright, sql.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1032,Test & QA Engineering,"Candidate ID 1032 | SDET
+Summary: Results-driven SDET with 7+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: system validation, troubleshooting, python, testing, debugging, automation, wireshark, electronics, playwright, pytest, jenkins.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1033,Test & QA Engineering,"Candidate ID 1033 | Test & Automation Engineer
+Summary: Results-driven Test & Automation Engineer with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: debugging, troubleshooting, automation, python, system validation, mysql, electronics, playwright, pytest, selenium, wireshark, git.
+Experience:
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1034,Test & QA Engineering,"Candidate ID 1034 | QA Automation Engineer
+Summary: Results-driven QA Automation Engineer with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: automation, testing, debugging, troubleshooting, system validation, python, jenkins, tcp/ip, git, mysql, ci/cd, linux, selenium.
+Experience:
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Collaborated in agile teams with strong problem solving and communication."
+1035,Test & QA Engineering,"Candidate ID 1035 | Hardware Validation Engineer
+Summary: Results-driven Hardware Validation Engineer with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: automation, python, debugging, troubleshooting, testing, linux, selenium, circuit design, electronics, ci/cd, sql.
+Experience:
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Automated PCB and embedded hardware validation suites in Python and pytest, reducing test cycle time by 45%.
+- Collaborated in agile teams with strong problem solving and communication."
+1036,Test & QA Engineering,"Candidate ID 1036 | SDET
+Summary: Results-driven SDET with 2+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: automation, debugging, system validation, python, selenium, mysql, tcp/ip, sql, git.
+Experience:
+- Performed root-cause debugging, circuit troubleshooting, and regression testing across Linux test benches.
+- Developed SQL verification scripts and automated CI/CD regression pipelines using Jenkins.
+- Collaborated in agile teams with strong problem solving and communication."
+1037,Software Engineering,"Candidate ID 1037 | Backend Software Engineer
+Summary: Results-driven Backend Software Engineer with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: unit testing, rest api, git, python, javascript, microservices, fastapi, docker, node.js, redis, ci/cd, react.
+Experience:
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Collaborated in agile teams with strong problem solving and communication."
+1038,Software Engineering,"Candidate ID 1038 | Full Stack Developer
+Summary: Results-driven Full Stack Developer with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: javascript, rest api, git, python, java, linux, ci/cd, redis, flask, microservices, django.
+Experience:
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Collaborated in agile teams with strong problem solving and communication."
+1039,Software Engineering,"Candidate ID 1039 | Software Engineer
+Summary: Results-driven Software Engineer with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: python, git, rest api, java, flask, fastapi, node.js, redis, docker, django, react.
+Experience:
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1040,Software Engineering,"Candidate ID 1040 | API Platform Engineer
+Summary: Results-driven API Platform Engineer with 5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: unit testing, rest api, javascript, python, java, git, docker, react, django, fastapi.
+Experience:
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1041,Software Engineering,"Candidate ID 1041 | Backend Software Engineer
+Summary: Results-driven Backend Software Engineer with 2.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: postgresql, java, git, unit testing, linux, django, typescript, react, microservices, docker, flask.
+Experience:
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Collaborated in agile teams with strong problem solving and communication."
+1042,Software Engineering,"Candidate ID 1042 | Full Stack Developer
+Summary: Results-driven Full Stack Developer with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: javascript, python, postgresql, git, java, redis, react, django, linux, typescript, docker, flask.
+Experience:
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Collaborated in agile teams with strong problem solving and communication."
+1043,Software Engineering,"Candidate ID 1043 | Software Engineer
+Summary: Results-driven Software Engineer with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: postgresql, rest api, javascript, python, unit testing, java, redis, microservices, django, ci/cd.
+Experience:
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1044,Software Engineering,"Candidate ID 1044 | API Platform Engineer
+Summary: Results-driven API Platform Engineer with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: java, git, postgresql, javascript, rest api, unit testing, python, ci/cd, typescript, node.js, docker, react, redis, fastapi.
+Experience:
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1045,Software Engineering,"Candidate ID 1045 | Backend Software Engineer
+Summary: Results-driven Backend Software Engineer with 2.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: postgresql, unit testing, rest api, javascript, python, java, git, microservices, react, docker, node.js, typescript.
+Experience:
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1046,Software Engineering,"Candidate ID 1046 | Full Stack Developer
+Summary: Results-driven Full Stack Developer with 7+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: postgresql, java, python, git, microservices, c++, react, ci/cd, linux, typescript, fastapi.
+Experience:
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Implemented modular backend services with 90%+ unit test coverage and automated GitHub Actions workflows.
+- Collaborated in agile teams with strong problem solving and communication."
+1047,Software Engineering,"Candidate ID 1047 | Software Engineer
+Summary: Results-driven Software Engineer with 2.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: git, java, javascript, postgresql, unit testing, rest api, python, docker, microservices, node.js, typescript, c++, django.
+Experience:
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1048,Software Engineering,"Candidate ID 1048 | API Platform Engineer
+Summary: Results-driven API Platform Engineer with 4+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: git, postgresql, java, unit testing, ci/cd, microservices, node.js, c++, typescript.
+Experience:
+- Architected high-throughput REST APIs and microservices in FastAPI backed by PostgreSQL and Redis.
+- Refactored legacy data access layers, cutting p95 API latency from 420ms to 110ms.
+- Collaborated in agile teams with strong problem solving and communication."
+1049,Data Analytics,"Candidate ID 1049 | Data Analyst
+Summary: Results-driven Data Analyst with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: power bi, excel, data visualization, sql, etl, python, matplotlib, plotly, mysql.
+Experience:
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Collaborated in agile teams with strong problem solving and communication."
+1050,Data Analytics,"Candidate ID 1050 | Business Intelligence Analyst
+Summary: Results-driven Business Intelligence Analyst with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: sql, data analysis, power bi, excel, matplotlib, statistics, pandas, python, mysql, postgresql, plotly.
+Experience:
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Collaborated in agile teams with strong problem solving and communication."
+1051,Data Analytics,"Candidate ID 1051 | Reporting Analyst
+Summary: Results-driven Reporting Analyst with 6+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: data analysis, sql, excel, data visualization, pandas, postgresql, python, etl, matplotlib, plotly.
+Experience:
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Collaborated in agile teams with strong problem solving and communication."
+1052,Data Analytics,"Candidate ID 1052 | Analytics Specialist
+Summary: Results-driven Analytics Specialist with 6+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: power bi, data analysis, tableau, excel, sql, postgresql, plotly, mysql, statistics.
+Experience:
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Collaborated in agile teams with strong problem solving and communication."
+1053,Data Analytics,"Candidate ID 1053 | Data Analyst
+Summary: Results-driven Data Analyst with 2.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: data analysis, sql, excel, data visualization, matplotlib, plotly, mysql, python, pandas, a/b testing, postgresql.
+Experience:
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Collaborated in agile teams with strong problem solving and communication."
+1054,Data Analytics,"Candidate ID 1054 | Business Intelligence Analyst
+Summary: Results-driven Business Intelligence Analyst with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: excel, power bi, data visualization, tableau, sql, data analysis, etl, mysql, python, a/b testing, pandas.
+Experience:
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Collaborated in agile teams with strong problem solving and communication."
+1055,Data Analytics,"Candidate ID 1055 | Reporting Analyst
+Summary: Results-driven Reporting Analyst with 6+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: tableau, power bi, data visualization, excel, matplotlib, pandas, etl, python, postgresql, mysql, a/b testing.
+Experience:
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Collaborated in agile teams with strong problem solving and communication."
+1056,Data Analytics,"Candidate ID 1056 | Analytics Specialist
+Summary: Results-driven Analytics Specialist with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: data visualization, data analysis, sql, power bi, python, mysql, postgresql, etl, a/b testing, matplotlib.
+Experience:
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Collaborated in agile teams with strong problem solving and communication."
+1057,Data Analytics,"Candidate ID 1057 | Data Analyst
+Summary: Results-driven Data Analyst with 6+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: tableau, power bi, data visualization, excel, pandas, mysql, matplotlib, postgresql, statistics, a/b testing.
+Experience:
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Collaborated in agile teams with strong problem solving and communication."
+1058,Data Analytics,"Candidate ID 1058 | Business Intelligence Analyst
+Summary: Results-driven Business Intelligence Analyst with 7+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: tableau, sql, power bi, excel, pandas, a/b testing, matplotlib, etl, python, postgresql.
+Experience:
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Collaborated in agile teams with strong problem solving and communication."
+1059,Data Analytics,"Candidate ID 1059 | Reporting Analyst
+Summary: Results-driven Reporting Analyst with 2.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: power bi, data analysis, tableau, data visualization, excel, sql, etl, mysql, matplotlib, postgresql, statistics.
+Experience:
+- Developed automated SQL ETL queries and Power BI dashboards tracking KPIs across 12 regional teams.
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Collaborated in agile teams with strong problem solving and communication."
+1060,Data Analytics,"Candidate ID 1060 | Analytics Specialist
+Summary: Results-driven Analytics Specialist with 2.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: excel, power bi, sql, data analysis, data visualization, tableau, pandas, matplotlib, python, statistics, plotly.
+Experience:
+- Cleaned and reconciled multi-source sales and operations tables using Python, Pandas, and Excel.
+- Partnered with product stakeholders to define funnel metrics and cohort retention reports.
+- Collaborated in agile teams with strong problem solving and communication."
+1061,DevOps & Cloud,"Candidate ID 1061 | DevOps Engineer
+Summary: Results-driven DevOps Engineer with 7+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: aws, linux, ci/cd, kubernetes, docker, terraform, git, jenkins, github actions, microservices, python.
+Experience:
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Managed Linux server fleets, container observability, and incident response automation.
+- Collaborated in agile teams with strong problem solving and communication."
+1062,DevOps & Cloud,"Candidate ID 1062 | Cloud Infrastructure Engineer
+Summary: Results-driven Cloud Infrastructure Engineer with 4+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: aws, docker, terraform, linux, kubernetes, ci/cd, networking, tcp/ip, microservices, github actions, git.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Collaborated in agile teams with strong problem solving and communication."
+1063,DevOps & Cloud,"Candidate ID 1063 | Site Reliability Engineer
+Summary: Results-driven Site Reliability Engineer with 6+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: kubernetes, terraform, linux, docker, ci/cd, gcp, networking, git, jenkins.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1064,DevOps & Cloud,"Candidate ID 1064 | Platform Engineer
+Summary: Results-driven Platform Engineer with 6+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: kubernetes, ci/cd, aws, docker, bash, tcp/ip, networking, python, gcp, microservices, jenkins.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1065,DevOps & Cloud,"Candidate ID 1065 | DevOps Engineer
+Summary: Results-driven DevOps Engineer with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: aws, terraform, linux, ci/cd, docker, tcp/ip, git, gcp, networking, microservices, jenkins.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1066,DevOps & Cloud,"Candidate ID 1066 | Cloud Infrastructure Engineer
+Summary: Results-driven Cloud Infrastructure Engineer with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: terraform, aws, kubernetes, ci/cd, git, bash, tcp/ip, jenkins.
+Experience:
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Collaborated in agile teams with strong problem solving and communication."
+1067,DevOps & Cloud,"Candidate ID 1067 | Site Reliability Engineer
+Summary: Results-driven Site Reliability Engineer with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: aws, docker, terraform, kubernetes, git, github actions, jenkins, azure, networking, microservices.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1068,DevOps & Cloud,"Candidate ID 1068 | Platform Engineer
+Summary: Results-driven Platform Engineer with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: docker, ci/cd, linux, aws, networking, github actions, jenkins, microservices, gcp.
+Experience:
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Managed Linux server fleets, container observability, and incident response automation.
+- Collaborated in agile teams with strong problem solving and communication."
+1069,DevOps & Cloud,"Candidate ID 1069 | DevOps Engineer
+Summary: Results-driven DevOps Engineer with 3+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: docker, linux, aws, ci/cd, terraform, kubernetes, gcp, azure, git, microservices, github actions, jenkins, networking.
+Experience:
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Collaborated in agile teams with strong problem solving and communication."
+1070,DevOps & Cloud,"Candidate ID 1070 | Cloud Infrastructure Engineer
+Summary: Results-driven Cloud Infrastructure Engineer with 6+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: kubernetes, linux, aws, ci/cd, azure, python, git, github actions, tcp/ip, microservices.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1071,DevOps & Cloud,"Candidate ID 1071 | Site Reliability Engineer
+Summary: Results-driven Site Reliability Engineer with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: kubernetes, ci/cd, aws, docker, linux, github actions, bash, python, microservices, jenkins, networking.
+Experience:
+- Managed Linux server fleets, container observability, and incident response automation.
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Collaborated in agile teams with strong problem solving and communication."
+1072,DevOps & Cloud,"Candidate ID 1072 | Platform Engineer
+Summary: Results-driven Platform Engineer with 2+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: aws, terraform, linux, docker, github actions, tcp/ip, gcp, azure, git.
+Experience:
+- Built zero-downtime GitHub Actions and Jenkins CI/CD pipelines with automated security scanning.
+- Provisioned multi-environment AWS infrastructure using Terraform, Docker, and Kubernetes.
+- Collaborated in agile teams with strong problem solving and communication."
+1073,Cybersecurity,"Candidate ID 1073 | Cybersecurity Analyst
+Summary: Results-driven Cybersecurity Analyst with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: wireshark, troubleshooting, networking, tcp/ip, linux, switching, azure, debugging, unix, routing.
+Experience:
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1074,Cybersecurity,"Candidate ID 1074 | Network Security Engineer
+Summary: Results-driven Network Security Engineer with 1+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: troubleshooting, networking, tcp/ip, wireshark, linux, aws, bash, automation, debugging, switching, python, routing.
+Experience:
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1075,Cybersecurity,"Candidate ID 1075 | Security Operations Specialist
+Summary: Results-driven Security Operations Specialist with 2.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: linux, wireshark, troubleshooting, tcp/ip, routing, python, debugging, automation.
+Experience:
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Collaborated in agile teams with strong problem solving and communication."
+1076,Cybersecurity,"Candidate ID 1076 | SOC Analyst
+Summary: Results-driven SOC Analyst with 1.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: troubleshooting, tcp/ip, linux, wireshark, automation, azure, unix, aws, bash, switching.
+Experience:
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Collaborated in agile teams with strong problem solving and communication."
+1077,Cybersecurity,"Candidate ID 1077 | Cybersecurity Analyst
+Summary: Results-driven Cybersecurity Analyst with 6+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: wireshark, networking, troubleshooting, tcp/ip, linux, debugging, switching, azure, routing, python, aws, automation.
+Experience:
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1078,Cybersecurity,"Candidate ID 1078 | Network Security Engineer
+Summary: Results-driven Network Security Engineer with 1+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: wireshark, tcp/ip, networking, linux, troubleshooting, python, automation, azure, routing, bash.
+Experience:
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Collaborated in agile teams with strong problem solving and communication."
+1079,Cybersecurity,"Candidate ID 1079 | Security Operations Specialist
+Summary: Results-driven Security Operations Specialist with 1.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: troubleshooting, tcp/ip, networking, linux, python, unix, azure, bash, aws.
+Experience:
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1080,Cybersecurity,"Candidate ID 1080 | SOC Analyst
+Summary: Results-driven SOC Analyst with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: networking, tcp/ip, troubleshooting, linux, aws, python, bash, routing, debugging.
+Experience:
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1081,Cybersecurity,"Candidate ID 1081 | Cybersecurity Analyst
+Summary: Results-driven Cybersecurity Analyst with 7+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: networking, linux, tcp/ip, wireshark, debugging, switching, unix, python.
+Experience:
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Collaborated in agile teams with strong problem solving and communication."
+1082,Cybersecurity,"Candidate ID 1082 | Network Security Engineer
+Summary: Results-driven Network Security Engineer with 6+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: networking, linux, tcp/ip, wireshark, debugging, automation, python, azure.
+Experience:
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Collaborated in agile teams with strong problem solving and communication."
+1083,Cybersecurity,"Candidate ID 1083 | Security Operations Specialist
+Summary: Results-driven Security Operations Specialist with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: wireshark, troubleshooting, tcp/ip, linux, automation, azure, python, aws, debugging, bash, switching.
+Experience:
+- Automated log triage and vulnerability alerting scripts in Python and Bash across Linux hosts.
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Collaborated in agile teams with strong problem solving and communication."
+1084,Cybersecurity,"Candidate ID 1084 | SOC Analyst
+Summary: Results-driven SOC Analyst with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: linux, troubleshooting, tcp/ip, networking, wireshark, aws, unix, routing, bash, switching, python, debugging.
+Experience:
+- Investigated network anomalies via Wireshark packet inspection and TCP/IP traffic analysis.
+- Hardened firewall routing/switching rules and conducted regular system security validation.
+- Collaborated in agile teams with strong problem solving and communication."
+1085,HR & Operations,"Candidate ID 1085 | Technical Recruiter
+Summary: Results-driven Technical Recruiter with 5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: project management, communication, leadership, stakeholder management, problem solving, scrum, sql, excel.
+Experience:
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Collaborated in agile teams with strong problem solving and communication."
+1086,HR & Operations,"Candidate ID 1086 | Talent Acquisition Specialist
+Summary: Results-driven Talent Acquisition Specialist with 4+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: stakeholder management, communication, leadership, project management, scrum, data analysis, sql, excel.
+Experience:
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
+1087,HR & Operations,"Candidate ID 1087 | HR Operations Analyst
+Summary: Results-driven HR Operations Analyst with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: project management, communication, leadership, stakeholder management, scrum, sql, excel, agile, data analysis, problem solving.
+Experience:
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Collaborated in agile teams with strong problem solving and communication."
+1088,HR & Operations,"Candidate ID 1088 | People Operations Partner
+Summary: Results-driven People Operations Partner with 1+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: stakeholder management, leadership, project management, communication, agile, scrum, power bi, data analysis, problem solving, excel.
+Experience:
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Collaborated in agile teams with strong problem solving and communication."
+1089,HR & Operations,"Candidate ID 1089 | Technical Recruiter
+Summary: Results-driven Technical Recruiter with 2+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: communication, stakeholder management, project management, leadership, data analysis, problem solving, power bi, scrum, excel, sql, agile.
+Experience:
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
+1090,HR & Operations,"Candidate ID 1090 | Talent Acquisition Specialist
+Summary: Results-driven Talent Acquisition Specialist with 3+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: project management, communication, leadership, stakeholder management, excel, agile, scrum, power bi.
+Experience:
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Collaborated in agile teams with strong problem solving and communication."
+1091,HR & Operations,"Candidate ID 1091 | HR Operations Analyst
+Summary: Results-driven HR Operations Analyst with 3+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: communication, leadership, stakeholder management, project management, agile, problem solving, data analysis, sql, scrum.
+Experience:
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Collaborated in agile teams with strong problem solving and communication."
+1092,HR & Operations,"Candidate ID 1092 | People Operations Partner
+Summary: Results-driven People Operations Partner with 1.5+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: communication, stakeholder management, leadership, project management, sql, scrum, data analysis, problem solving.
+Experience:
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Collaborated in agile teams with strong problem solving and communication."
+1093,HR & Operations,"Candidate ID 1093 | Technical Recruiter
+Summary: Results-driven Technical Recruiter with 5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: communication, stakeholder management, leadership, project management, sql, data analysis, problem solving, scrum, excel.
+Experience:
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
+1094,HR & Operations,"Candidate ID 1094 | Talent Acquisition Specialist
+Summary: Results-driven Talent Acquisition Specialist with 2.5+ years of experience delivering reliable solutions. Education: Bachelor of Engineering.
+Technical Skills: leadership, project management, communication, stakeholder management, power bi, scrum, agile, sql, excel, problem solving.
+Experience:
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
+1095,HR & Operations,"Candidate ID 1095 | HR Operations Analyst
+Summary: Results-driven HR Operations Analyst with 7+ years of experience delivering reliable solutions. Education: B.E. in Electronics & Communication.
+Technical Skills: project management, stakeholder management, communication, leadership, agile, scrum, sql, data analysis.
+Experience:
+- Coordinated structured interview rubrics and cross-functional stakeholder alignment.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
+1096,HR & Operations,"Candidate ID 1096 | People Operations Partner
+Summary: Results-driven People Operations Partner with 1.5+ years of experience delivering reliable solutions. Education: M.Sc. in Data Science.
+Technical Skills: leadership, stakeholder management, project management, communication, agile, problem solving, excel, power bi, sql, scrum.
+Experience:
+- Built hiring funnel tracking spreadsheets in Excel and Power BI to reduce time-to-hire by 22%.
+- Managed full-cycle technical hiring pipelines for engineering and data teams across 40+ roles.
+- Collaborated in agile teams with strong problem solving and communication."
